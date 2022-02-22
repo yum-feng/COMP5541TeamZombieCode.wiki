@@ -1,0 +1,1 @@
+[Start with GitHub](https://github.com/ramou/COMP5541TeamZombie/blob/main/docs/GitHubDoc.txt)
