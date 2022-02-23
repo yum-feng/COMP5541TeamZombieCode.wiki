@@ -1,1 +1,2 @@
-[Minutes Meeting](https://github.com/ramou/COMP5541TeamZombie/tree/main/meetings)
+- [Minutes Meeting](https://github.com/ramou/COMP5541TeamZombie/tree/main/meetings)
+- [Meetings Agenda](https://docs.google.com/document/d/1Bxs0RC7e2L8VcufSH2o3JkWJc9SDw09plADK-ogQVL4/edit)
