@@ -1,2 +1,2 @@
-- [Static Testing](https://github.com/yum-feng/COMP5541TeamZombieCode/pull/13/files/972c1d4d64abf845dbbbb6d75a565a9901dcb11c#diff-419d79ae7d440d49b3fa5fa7739f5f3a359e3ca42c3fa942e5604ae3474eb35b)
+- [Static Testing](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/docs/contributing.md)
 - [UAT Cases](https://docs.google.com/spreadsheets/d/1AbOuRrOdQryl7qMKiPKpUTkNKakuz-IzniBUng2eBlE/edit#gid=1997314661)
