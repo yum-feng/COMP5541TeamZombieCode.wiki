@@ -1,2 +1,3 @@
 - [Static Testing](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/docs/contributing.md)
 - [UAT Cases](https://docs.google.com/spreadsheets/d/1AbOuRrOdQryl7qMKiPKpUTkNKakuz-IzniBUng2eBlE/edit#gid=1997314661)
+- Integration Testing
