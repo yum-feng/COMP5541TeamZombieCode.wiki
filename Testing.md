@@ -1,3 +1,4 @@
-- [Static Testing](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/docs/contributing.md)
+- [Static Testing. Peer review Rules](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/docs/contributing.md)
+- [Static Testing. Linter](https://github.com/ramou/COMP5541TeamZombie/blob/main/docs/Linter.md)
 - [UAT Cases](https://docs.google.com/spreadsheets/d/1AbOuRrOdQryl7qMKiPKpUTkNKakuz-IzniBUng2eBlE/edit#gid=1997314661)
 - Integration Testing
