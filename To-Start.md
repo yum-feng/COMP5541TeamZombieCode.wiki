@@ -1,4 +1,4 @@
 - [Start with GitHub](https://github.com/ramou/COMP5541TeamZombie/blob/main/docs/GitHubDoc.txt)
 - [Start with Forge](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/README_forge.txt)
-- [Connecting Eclipse and GitHub] (https://docs.google.com/document/d/1pWXsfdjjawAn2w68sv_TYwnY-_tjM2O3VHpdRlYGydo/edit)
+- [Connecting Eclipse and GitHub](https://docs.google.com/document/d/1pWXsfdjjawAn2w68sv_TYwnY-_tjM2O3VHpdRlYGydo/edit)
 - [First Run Instruction](https://github.com/yum-feng/COMP5541TeamZombieCode/blob/master/README.md)
